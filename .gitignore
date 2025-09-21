@@ -1,0 +1,26 @@
+# Add ये lines भी (important हैं):
+
+# Dependencies
+node_modules/
+npm-debug.log*
+
+# Runtime data  
+uploads/
+output/
+*.log
+
+# PM2 files
+.pm2/
+logs/
+
+# Environment files
+.env
+.env.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
